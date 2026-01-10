@@ -9,12 +9,19 @@ function App() {
 
 const addValue = () =>{
   console.log("clicked",counter);
+    setCounter(prevCounter =>prevCounter + 1 ); //setcounter func accept call back function and its gives us prev value or prevcounter 
+  setCounter(prevCounter =>prevCounter + 1 );  //setcounter func accept call back function and its gives us prev value or prevcounter 
+  setCounter(prevCounter =>prevCounter + 1 );  //setcounter func accept call back function and its gives us prev value or prevcounter 
+  setCounter(prevCounter =>prevCounter + 1 );  //setcounter func accept call back function and its gives us prev value or prevcounter 
+
+  
+  
   for (let index = 1; index < 20; index++) {
     if(counter == 20){
       break
      
     }else{
-      setCounter(counter +1)
+      //setCounter(counter +1)
     }
     
   }
